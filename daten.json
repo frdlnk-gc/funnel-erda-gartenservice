@@ -1,0 +1,147 @@
+{
+ "firma": "ERDA Gartenservice",
+ "firma_genitiv": "von ERDA Gartenservice",
+ "stelle": "Bauleiter (m/w/d)",
+ "ort": "Ladenburg",
+ "plz": "68526",
+ "branche": "galabau",
+ "stelle_id": 1540,
+ "farbe_primary": "#007A5A",
+ "farbe_secondary": "#95C11F",
+ "region_badge": "Ladenburg & Umgebung",
+ "benefit_top": "Kurzer Freitag & 30 Tage Urlaub",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit oder Teilzeit",
+  "30 Tage Urlaub",
+  "Kurzer Freitag",
+  "Flexible Arbeitszeiten",
+  "Jobrad-Leasing",
+  "Firmenhandy & komplette Arbeitskleidung",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Strukturierte Abläufe & flache Hierarchie",
+  "Freundliches Arbeitsklima & Betriebsausflüge"
+ ],
+ "aufgaben": [
+  "Du betreust vor allem unsere Stammkunden bei der Umsetzung grüner Projekte und Pflegeleistungen",
+  "Du kümmerst dich um die Angebotserstellung, die Baubegleitung und die Abrechnung",
+  "Du koordinierst die Arbeiten in unserem Team",
+  "Der Großteil unserer Projekte liegt in Ladenburg und der direkten Umgebung",
+  "Egal, ob du schon Erfahrung mitbringst oder nach Meister, Techniker oder Studium den nächsten Schritt gehen möchtest: Bei uns wächst du in Ruhe in deine Aufgaben hinein"
+ ],
+ "anforderung": "Du hast eine Weiterbildung zum Meister oder Techniker (m/w/d) im GaLaBau, ein abgeschlossenes Studium im Garten- und Landschaftsbau (oder verwandtem Bereich) oder eine vergleichbare Qualifikation mit fundierter Praxiserfahrung. Du arbeitest strukturiert, eigenverantwortlich und wirtschaftlich und hast ein sicheres Gespür für Termin- und Kostenkontrolle. Du trittst freundlich und sicher gegenüber Kundinnen und Kunden auf und hast Freude daran, Mitarbeitende zu führen und Auszubildende zu begleiten. Du hast den Führerschein Klasse B und gehst sicher mit MS Office und Dataflor um.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Meister / Techniker GaLaBau",
+   "icon": "🎓",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung als Bauleiter",
+     "icon": "🦺"
+    },
+    {
+     "label": "Berufserfahrung im GaLaBau",
+     "icon": "🌿"
+    },
+    {
+     "label": "Gerade abgeschlossen",
+     "icon": "🎓"
+    }
+   ]
+  },
+  {
+   "label": "Studium GaLaBau o. ä.",
+   "icon": "📐",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung als Bauleiter",
+     "icon": "🦺"
+    },
+    {
+     "label": "Berufserfahrung im GaLaBau",
+     "icon": "🌿"
+    },
+    {
+     "label": "Gerade abgeschlossen",
+     "icon": "🎓"
+    }
+   ]
+  },
+  {
+   "label": "Vergleichbare Qualifikation",
+   "icon": "🌿",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Praxis",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Praxis",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Praxis",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1986",
+    "label": "gegründet"
+   }
+  ],
+  "text": "ERDA Gartenservice aus Ladenburg setzt grüne Projekte und Pflegeleistungen um, vor allem für Stammkunden. Der Großteil der Projekte liegt in Ladenburg und der direkten Umgebung."
+ },
+ "kunde_tab": "142 ERDA Gartenservice",
+ "quelle": "https://erda-gartenservice.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/team-planbesprechung.jpg",
+ "bilder": [
+  "img/team-pflasterarbeiten.jpg",
+  "img/mitarbeiter-pflege-graeser.jpg",
+  "img/schaugarten-mondtor.jpg",
+  "img/garten-teich.jpg",
+  "img/pool-garten.jpg",
+  "img/garten-rasen-ahorn.jpg",
+  "img/natursteintreppe.jpg",
+  "img/tulpenweg.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Ladenburg (68526)"
+ },
+ "meta_geo": [
+  "Boveristraße 37, 68526 Ladenburg"
+ ]
+}
