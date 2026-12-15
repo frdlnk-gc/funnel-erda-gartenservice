@@ -1,0 +1,67 @@
+[
+ {
+  "logo": "logo-hd.png",
+  "primary": "#007A5A",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN LADENBURG (68526)",
+  "headline": [
+   "Bauleiter (m/w/d)"
+  ],
+  "name": "V02-wir-suchen",
+  "foto": "img/foto-hd-team-planbesprechung.jpg",
+  "panel": "top",
+  "panel_hoehe": 0.5,
+  "fokus": [
+   0.5,
+   0.35
+  ],
+  "subline": "Angebote, Baubegleitung & Abrechnung für Stammkunden"
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#007A5A",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN LADENBURG (68526)",
+  "headline": [
+   "Bauleiter (m/w/d)"
+  ],
+  "name": "V02-wir-suchen",
+  "foto": "img/foto-hd-team-planbesprechung.jpg",
+  "panel": "top",
+  "panel_hoehe": 0.5,
+  "fokus": [
+   0.5,
+   0.35
+  ],
+  "subline": "Angebote, Baubegleitung & Abrechnung für Stammkunden",
+  "format": "9x16",
+  "fokus_9x16": [
+   0.55,
+   0.3
+  ],
+  "zoom_9x16": 1.0
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#007A5A",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN LADENBURG (68526)",
+  "headline": [
+   "Bauleiter (m/w/d)"
+  ],
+  "name": "V03-checkliste",
+  "foto": "img/foto-hd-schaugarten-mondtor.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "checkliste": [
+   "Kurzer Freitag & 30 Tage Urlaub",
+   "Unbefristet in Voll- oder Teilzeit",
+   "Jobrad-Leasing & Firmenhandy"
+  ]
+ }
+]

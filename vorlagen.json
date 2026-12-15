@@ -1,0 +1,61 @@
+{
+ "firma": "ERDA",
+ "p": "#007A5A",
+ "ort": "Ladenburg",
+ "umg": "Ladenburg · Mannheim · Heidelberg",
+ "zentrum": [
+  49.4778048,
+  8.593963
+ ],
+ "logo": "logo-hd.png",
+ "stelle": "Bauleiter (m/w/d)",
+ "pola": [
+  [
+   "Im Einsatz",
+   "img/foto-hd-mitarbeiter-gartenarbeit.jpg",
+   "50% 30%",
+   75,
+   330,
+   -5
+  ],
+  [
+   "Pflege",
+   "img/foto-hd-mitarbeiter-pflege-graeser.jpg",
+   "55% 45%",
+   560,
+   305,
+   4
+  ],
+  [
+   "Unsere Gärten",
+   "img/foto-hd-garten-teich.jpg",
+   "50% 50%",
+   255,
+   700,
+   -2
+  ]
+ ],
+ "pola_zoom": "cover",
+ "tk_photo": [
+  "img/foto-hd-team-pflasterarbeiten.jpg",
+  "50% 30%"
+ ],
+ "tk_felder": [
+  [
+   "STELLE",
+   "Bauleiter (m/w/d)"
+  ],
+  [
+   "ARBEITSORT",
+   "Ladenburg (68526)"
+  ],
+  [
+   "VERTRAG",
+   "Unbefristet"
+  ],
+  [
+   "ARBEITSZEIT",
+   "Voll- oder Teilzeit"
+  ]
+ ]
+}
