@@ -126,16 +126,13 @@
  "kunde_tab": "142 ERDA Gartenservice",
  "quelle": "https://erda-gartenservice.green-careers.de",
  "logo": "logo.png",
- "hero_bild": "img/team-planbesprechung.jpg",
+ "hero_bild": "img/portal/firmengalerie-01.jpg",
  "bilder": [
-  "img/team-pflasterarbeiten.jpg",
-  "img/mitarbeiter-pflege-graeser.jpg",
-  "img/schaugarten-mondtor.jpg",
-  "img/garten-teich.jpg",
-  "img/pool-garten.jpg",
-  "img/garten-rasen-ahorn.jpg",
-  "img/natursteintreppe.jpg",
-  "img/tulpenweg.jpg"
+  "img/portal/firmengalerie-05.jpg",
+  "img/portal/firmengalerie-02.jpg",
+  "img/portal/firmengalerie-03.jpg",
+  "img/portal/firmengalerie-04.jpg",
+  "img/portal/firmengalerie-01.jpg"
  ],
  "karte": {
   "bild": "img/karte.jpg",

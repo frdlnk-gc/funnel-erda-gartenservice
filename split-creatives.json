@@ -8,12 +8,12 @@
    "Bauleiter (m/w/d)"
   ],
   "name": "V02-wir-suchen",
-  "foto": "img/foto-hd-team-planbesprechung.jpg",
+  "foto": "img/portal/firmengalerie-03.jpg",
   "panel": "top",
   "panel_hoehe": 0.5,
   "fokus": [
    0.5,
-   0.35
+   0.6
   ],
   "subline": "Angebote, Baubegleitung & Abrechnung für Stammkunden"
  },
@@ -26,18 +26,18 @@
    "Bauleiter (m/w/d)"
   ],
   "name": "V02-wir-suchen",
-  "foto": "img/foto-hd-team-planbesprechung.jpg",
+  "foto": "img/portal/firmengalerie-03.jpg",
   "panel": "top",
   "panel_hoehe": 0.5,
   "fokus": [
    0.5,
-   0.35
+   0.6
   ],
   "subline": "Angebote, Baubegleitung & Abrechnung für Stammkunden",
   "format": "9x16",
   "fokus_9x16": [
-   0.55,
-   0.3
+   0.5,
+   0.5
   ],
   "zoom_9x16": 1.0
  },
@@ -50,7 +50,7 @@
    "Bauleiter (m/w/d)"
   ],
   "name": "V03-checkliste",
-  "foto": "img/foto-hd-schaugarten-mondtor.jpg",
+  "foto": "img/portal/firmengalerie-05.jpg",
   "panel": "bottom",
   "panel_hoehe": 0.58,
   "panel_bg": "#FFFFFF",

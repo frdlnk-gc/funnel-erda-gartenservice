@@ -11,25 +11,25 @@
  "stelle": "Bauleiter (m/w/d)",
  "pola": [
   [
-   "Im Einsatz",
-   "img/foto-hd-mitarbeiter-gartenarbeit.jpg",
-   "50% 30%",
+   "Unser Betrieb",
+   "img/portal/firmengalerie-01.jpg",
+   "40% 50%",
    75,
    330,
    -5
   ],
   [
-   "Pflege",
-   "img/foto-hd-mitarbeiter-pflege-graeser.jpg",
-   "55% 45%",
+   "Unsere Gärten",
+   "img/portal/firmengalerie-02.jpg",
+   "50% 50%",
    560,
    305,
    4
   ],
   [
-   "Unsere Gärten",
-   "img/foto-hd-garten-teich.jpg",
-   "50% 50%",
+   "Unsere Projekte",
+   "img/portal/firmengalerie-04.jpg",
+   "50% 40%",
    255,
    700,
    -2
@@ -37,8 +37,8 @@
  ],
  "pola_zoom": "cover",
  "tk_photo": [
-  "img/foto-hd-team-pflasterarbeiten.jpg",
-  "50% 30%"
+  "img/portal/firmengalerie-04.jpg",
+  "50% 40%"
  ],
  "tk_felder": [
   [

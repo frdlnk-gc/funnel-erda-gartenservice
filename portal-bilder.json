@@ -1,0 +1,60 @@
+{
+ "stelle_id": 1540,
+ "betrieb_id": 1085,
+ "bilder": [
+  {
+   "datei": "img/portal/firmentitelbild-01.jpg",
+   "herkunft": "firmentitelbild",
+   "medienfassung": "7e760180-ab73-4bc0-9594-2d3d1f4a6f81",
+   "groesse": [
+    4000,
+    3000
+   ]
+  },
+  {
+   "datei": "img/portal/firmengalerie-01.jpg",
+   "herkunft": "firmengalerie",
+   "medienfassung": "8a3bd8cd-eee1-4a3f-9553-a7ce37de615a",
+   "groesse": [
+    1419,
+    547
+   ]
+  },
+  {
+   "datei": "img/portal/firmengalerie-02.jpg",
+   "herkunft": "firmengalerie",
+   "medienfassung": "7e96e341-7db0-4b44-abae-a57acb5dad5a",
+   "groesse": [
+    1149,
+    401
+   ]
+  },
+  {
+   "datei": "img/portal/firmengalerie-03.jpg",
+   "herkunft": "firmengalerie",
+   "medienfassung": "d2af3b88-21e9-4ba2-b8b6-be8bc2494bea",
+   "groesse": [
+    1153,
+    2048
+   ]
+  },
+  {
+   "datei": "img/portal/firmengalerie-04.jpg",
+   "herkunft": "firmengalerie",
+   "medienfassung": "e59ee1e5-daca-404b-aa0d-2d31e8a527fb",
+   "groesse": [
+    933,
+    1400
+   ]
+  },
+  {
+   "datei": "img/portal/firmengalerie-05.jpg",
+   "herkunft": "firmengalerie",
+   "medienfassung": "ceabf076-5bad-4c0b-8dbf-9682802383e0",
+   "groesse": [
+    4000,
+    3000
+   ]
+  }
+ ]
+}
